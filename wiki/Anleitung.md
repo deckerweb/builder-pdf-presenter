@@ -2,6 +2,13 @@
 
 [English](User-guide) · [Überblick](Ueberblick) · [Fragen nach Themen](Fragen)
 
+## Video-Tour (Englisch)
+
+Die englische Plugin-Tour zeigt PDF-Karten, Sammlungen und den Reader in WordPress. Ein Klick auf das Vorschaubild öffnet das Video auf YouTube.
+
+[![Builder PDF Presenter: Plugin-Tour auf YouTube ansehen (Englisch)](https://raw.githubusercontent.com/deckerweb/builder-pdf-presenter/main/.github/assets/video-preview-en.svg)](https://www.youtube.com/watch?v=5eDEpTRvIek)
+
+
 ## Unterstützte Editoren
 
 Builder PDF Presenter unterstützt den WordPress-Block-Editor (Gutenberg): Dokumente werden mit den Blöcken und Patterns des Plugins eingebunden. Im Classic Editor erfolgt die Einbindung über Shortcodes. Ist Bricks Builder installiert und aktiv, stehen zusätzlich eigene native Elemente zur Verfügung.

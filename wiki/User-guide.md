@@ -2,6 +2,13 @@
 
 [Deutsch](Anleitung) · [Overview](Overview) · [FAQ by topic](FAQ)
 
+## Video walkthrough
+
+Take a tour of PDF cards, collections and the reader in WordPress. Click the preview to watch the video on YouTube.
+
+[![Builder PDF Presenter: watch the plugin tour on YouTube](https://raw.githubusercontent.com/deckerweb/builder-pdf-presenter/main/.github/assets/video-preview-en.svg)](https://www.youtube.com/watch?v=5eDEpTRvIek)
+
+
 ## Supported editors
 
 Use Builder PDF Presenter with the WordPress Block Editor (Gutenberg): insert documents with its blocks and patterns. The Classic Editor is supported through shortcodes. When Bricks Builder is installed and active, dedicated native elements are also available.

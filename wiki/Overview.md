@@ -18,6 +18,7 @@ Version **1.0.1** · WordPress **6.9+** · PHP **8.3+**
 
 - [At a Glance](#at-a-glance)
 - [Getting started](#getting-started)
+- [Video walkthrough](#video-walkthrough)
 - [Feature Highlights](#feature-highlights)
 - [FAQ](#faq)
 - [Changelog](#changelog)
@@ -34,6 +35,13 @@ Version **1.0.1** · WordPress **6.9+** · PHP **8.3+**
 - Document and filter blocks, eight starter patterns, shortcodes and three native Bricks elements.
 - Optional central reader watermark; explicit PDF Poster migration with recovery.
 - Local Site Health checks and permission-aware Command Palette shortcuts.
+
+## Video walkthrough
+
+Take a tour of PDF cards, collections and the reader in WordPress. Click the preview to watch the video on YouTube.
+
+[![Builder PDF Presenter: watch the plugin tour on YouTube](https://raw.githubusercontent.com/deckerweb/builder-pdf-presenter/main/.github/assets/video-preview-en.svg)](https://www.youtube.com/watch?v=5eDEpTRvIek)
+
 
 ## Getting started
 
@@ -142,6 +150,8 @@ For years, club and community clients needed a simple way to publish PDFs. Missi
 Report suspected vulnerabilities privately; follow [SECURITY.md](Help-and-security). Do not post customer files, credentials or exploit details in public support requests.
 
 To support the project: [Ko-fi](https://ko-fi.com/deckerweb) · [Buy Me a Coffee](https://buymeacoffee.com/daveshine) · [PayPal](https://paypal.me/deckerweb).
+
+News about deckerweb plugins: [Subscribe to the newsletter](https://deckerwebplugins.com/newsletter/?source=builder-pdf-presenter&platform=github&lang=en).
 
 © 2026 David Decker – DECKERWEB. Plugin license: [GPL v2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
 PDF.js: Apache-2.0, see vendor/pdfjs/LICENSE. Embedded deckerweb components retain their included notices. Original PDF Presenter interface glyphs by David Decker – DECKERWEB. Any retained Tabler asset notices are in vendor/tabler/LICENSE.

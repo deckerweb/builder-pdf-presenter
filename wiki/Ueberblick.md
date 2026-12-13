@@ -18,6 +18,7 @@ Version **1.0.1** · WordPress **6.9+** · PHP **8.3+**
 
 - [Auf einen Blick](#auf-einen-blick)
 - [Einstieg](#einstieg)
+- [Video-Tour (Englisch)](#video-tour-englisch)
 - [Feature Highlights](#feature-highlights)
 - [Häufige Fragen](#häufige-fragen)
 - [Änderungsverlauf](#änderungsverlauf)
@@ -34,6 +35,13 @@ Version **1.0.1** · WordPress **6.9+** · PHP **8.3+**
 - Block-Editor-Block, acht Patterns, Shortcodes und drei native Bricks-Elemente.
 - Optionales zentrales Reader-Wasserzeichen; ausdrückliche PDF-Poster-Migration mit Wiederherstellung.
 - Lokale Website-Zustand-Prüfungen und berechtigungsabhängige Schnellzugriffe in der Befehlspalette.
+
+## Video-Tour (Englisch)
+
+Die englische Plugin-Tour zeigt PDF-Karten, Sammlungen und den Reader in WordPress. Ein Klick auf das Vorschaubild öffnet das Video auf YouTube.
+
+[![Builder PDF Presenter: Plugin-Tour auf YouTube ansehen (Englisch)](https://raw.githubusercontent.com/deckerweb/builder-pdf-presenter/main/.github/assets/video-preview-en.svg)](https://www.youtube.com/watch?v=5eDEpTRvIek)
+
 
 ## Einstieg
 
@@ -141,6 +149,8 @@ Seit Jahren brauchten Kunden aus Vereinen und Gemeinden eine einfache PDF-Veröf
 Sicherheitslücken vertraulich melden; dazu die [Sicherheitsrichtlinie](Help-and-security) beachten. Keine Kundendateien, Zugangsdaten oder Exploit-Details öffentlich in Hilfeanfragen teilen.
 
 Das Projekt unterstützen: [Ko-fi](https://ko-fi.com/deckerweb) · [Buy Me a Coffee](https://buymeacoffee.com/daveshine) · [PayPal](https://paypal.me/deckerweb).
+
+Neuigkeiten zu deckerweb Plugins: [Newsletter abonnieren](https://deckerwebplugins.com/newsletter/?source=builder-pdf-presenter&platform=github&lang=de).
 
 © 2026 David Decker – DECKERWEB. Plugin-Lizenz: [GPL v2 oder höher](https://www.gnu.org/licenses/gpl-2.0.html).
 PDF.js: Apache-2.0, siehe vendor/pdfjs/LICENSE. Eingebundene deckerweb-Komponenten behalten ihre Lizenzhinweise. Eigene PDF-Presenter-UI-Symbole von David Decker – DECKERWEB. Verbliebene Tabler-Hinweise: vendor/tabler/LICENSE.
